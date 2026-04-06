@@ -1,0 +1,59 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+אוסף שעוני יד וינטג&#39; נדירים ומעוצבים בקפידה. מ-olivia burton silver watch ועד יצירות עתיקות נצחיות — כל שעון מספר סיפור. גלה את הקולקציה שלנו עכשיו.
+
+### אוספים
+https://example.com/curation
+צלול לתוך עולם של שעוני יד מיוחדים הכוללים את breitling superocean 44 blue ועוד יצירות מופת. כל פריט נבחר ביד אמן עבור אוהבי שעונות אמיתיים. גלה את האוסף המלא.
+
+### מורשת
+https://example.com/heritage
+הכר את הסיפור, המלאכה והמסורת שמאחורי כל שעון וינטג&#39; באוסף Watch Collect. מ-olivia burton silver watch ועד יצירות היסטוריות — כאן שוכנת הנשמה של שעונות עתיקה.
+
+### צור קשר
+https://example.com/contact
+יש לך שאלה על breitling superocean 44 blue או על שעון וינטג&#39; מסוים? צוות Watch Collect כאן בשבילך. צור קשר עוד היום ונעזור לך למצוא את היצירה המושלמת.
+
+### Products
+https://example.com/products
+המוצרים שלנו - Watch Collect
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - Watch Collect
+
+### Category
+https://example.com/category/:slug
+מוצרים - Watch Collect
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
